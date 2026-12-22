@@ -47,3 +47,6 @@ A cover of a song from Deltarune Chapter 4, using a mix of recorded instruments 
 
 A mashup of an Undertale and a Deltarune song which I produced from scratch, using various free audio samples. Thumbnail by me.
 
+### Arranging for a cappella and voice
+Including _Trade Mistakes_ opb. Panic! at the Disco, _Purple_ opb. Olivia Rodrigo, _Add up My Love_ opb. Clairo, etc., as well as original music. If interested, email for samples!
+
