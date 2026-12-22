@@ -1,6 +1,6 @@
 description: >
   Undergraduate student at Swarthmore College, class of '28. Honors candidate for a double major in Film and Media Studies and Computer Science.
-  <br> Researching game studies and digital media.
+  <br> <br> Researching game studies and digital media.
 
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
